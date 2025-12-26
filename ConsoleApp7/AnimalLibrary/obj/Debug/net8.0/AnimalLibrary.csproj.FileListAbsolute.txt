@@ -1,0 +1,11 @@
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\bin\Debug\net8.0\AnimalLibrary.deps.json
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\bin\Debug\net8.0\AnimalLibrary.dll
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\bin\Debug\net8.0\AnimalLibrary.pdb
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.AssemblyInfoInputs.cache
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.AssemblyInfo.cs
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.csproj.CoreCompileInputs.cache
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.dll
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\refint\AnimalLibrary.dll
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\AnimalLibrary.pdb
+C:\Users\polin\Desktop\ConsoleApp7\AnimalLibrary\obj\Debug\net8.0\ref\AnimalLibrary.dll

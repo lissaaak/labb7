@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram>
+  <Class Name="CustomCommentAttribute">
+    <Properties>
+      <Property Name="Comment" Type="String" />
+      <Property Name="TypeId" Type="Object" />
+    </Properties>
+    <Methods />
+  </Class>
+  <Class Name="Animal">
+    <Comment>Базовый абстрактный класс, описывающий любое животное.</Comment>
+    <Properties>
+      <Property Name="Country" Type="String" />
+      <Property Name="HideFromOtherAnimals" Type="Boolean" />
+      <Property Name="Name" Type="String" />
+      <Property Name="WhatAnimal" Type="String" />
+    </Properties>
+    <Methods>
+      <Method Name="Deconstruct" ReturnType="Void" />
+      <Method Name="GetClassificationAnimal" ReturnType="eClassificationAnimal" />
+      <Method Name="GetFavoriteFood" ReturnType="eFavoriteFood" />
+      <Method Name="SayHello" ReturnType="Void" />
+    </Methods>
+  </Class>
+  <Class Name="Cow">
+    <Comment>Класс, описывающий корову. Дает молоко.</Comment>
+    <Properties>
+      <Property Name="Country" Type="String" />
+      <Property Name="HideFromOtherAnimals" Type="Boolean" />
+      <Property Name="Name" Type="String" />
+      <Property Name="WhatAnimal" Type="String" />
+    </Properties>
+    <Methods>
+      <Method Name="GetClassificationAnimal" ReturnType="eClassificationAnimal" />
+      <Method Name="GetFavoriteFood" ReturnType="eFavoriteFood" />
+      <Method Name="SayHello" ReturnType="Void" />
+    </Methods>
+  </Class>
+  <Class Name="Lion">
+    <Comment>Класс, описывающий льва. Царь зверей.</Comment>
+    <Properties>
+      <Property Name="Country" Type="String" />
+      <Property Name="HideFromOtherAnimals" Type="Boolean" />
+      <Property Name="Name" Type="String" />
+      <Property Name="WhatAnimal" Type="String" />
+    </Properties>
+    <Methods>
+      <Method Name="GetClassificationAnimal" ReturnType="eClassificationAnimal" />
+      <Method Name="GetFavoriteFood" ReturnType="eFavoriteFood" />
+      <Method Name="SayHello" ReturnType="Void" />
+    </Methods>
+  </Class>
+  <Class Name="Pig">
+    <Comment>Класс, описывающий свинью. Очень умное животное.</Comment>
+    <Properties>
+      <Property Name="Country" Type="String" />
+      <Property Name="HideFromOtherAnimals" Type="Boolean" />
+      <Property Name="Name" Type="String" />
+      <Property Name="WhatAnimal" Type="String" />
+    </Properties>
+    <Methods>
+      <Method Name="GetClassificationAnimal" ReturnType="eClassificationAnimal" />
+      <Method Name="GetFavoriteFood" ReturnType="eFavoriteFood" />
+      <Method Name="SayHello" ReturnType="Void" />
+    </Methods>
+  </Class>
+</ClassDiagram>
